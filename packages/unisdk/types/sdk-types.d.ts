@@ -13,6 +13,4 @@ export interface CmstopUniPlugin {
     data: { key: string; params: any },
     callback: (result: any) => void
   ): void;
-  // Harmony 通信
-  syncFuncHarmony(data: { key: string; params: any }): CmstopCallbackResult;
 }
