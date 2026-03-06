@@ -3,6 +3,7 @@ export type CmstopCallbackResult = {
   code: number;
   message?: string;
   data: any;
+  type?: string;
 };
 
 export interface CmstopCallbacks {
